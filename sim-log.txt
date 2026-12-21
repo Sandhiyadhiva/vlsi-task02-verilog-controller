@@ -1,0 +1,22 @@
+ROW,1,reset=0 enable=0 a=0 b=0,expected=0,observed=0,PASS
+ROW,2,reset=0 enable=0 a=0 b=1,expected=0,observed=0,PASS
+ROW,3,reset=0 enable=0 a=1 b=0,expected=0,observed=0,PASS
+ROW,4,reset=0 enable=0 a=1 b=1,expected=0,observed=0,PASS
+ROW,5,reset=0 enable=1 a=0 b=0,expected=0,observed=0,PASS
+ROW,6,reset=0 enable=1 a=0 b=1,expected=0,observed=0,PASS
+ROW,7,reset=0 enable=1 a=1 b=0,expected=0,observed=0,PASS
+ROW,8,reset=0 enable=1 a=1 b=1,expected=1,observed=1,PASS
+ROW,9,reset=1 enable=0 a=0 b=0,expected=0,observed=0,PASS
+ROW,10,reset=1 enable=0 a=0 b=1,expected=0,observed=0,PASS
+ROW,11,reset=1 enable=0 a=1 b=0,expected=0,observed=0,PASS
+ROW,12,reset=1 enable=0 a=1 b=1,expected=0,observed=0,PASS
+ROW,13,reset=1 enable=1 a=0 b=0,expected=0,observed=0,PASS
+ROW,14,reset=1 enable=1 a=0 b=1,expected=0,observed=0,PASS
+ROW,15,reset=1 enable=1 a=1 b=0,expected=0,observed=0,PASS
+ROW,16,reset=1 enable=1 a=1 b=1,expected=0,observed=0,PASS
+SUMMARY,practice rows passed 16/16
+TEST,V1,Normal input (0 1 1 1),1,1,PASS
+TEST,V4,Reset priority (1 1 1 1),0,0,PASS
+TEST,V3,Constraint violation (input_b = X),X,x,PASS
+TEST,V2,Missing reset at power-up (before first edge),X,x,PASS
+TEST,V2b,After one reset edge,0,0,PASS

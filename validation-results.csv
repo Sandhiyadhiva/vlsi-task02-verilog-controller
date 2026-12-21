@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+V1,Normal input (0 1 1 1),1,1,PASS,sim-log.txt
+V2,Missing reset at power-up (before first edge),X,x,PASS,sim-log.txt
+V2b,After one reset edge,0,0,PASS,sim-log.txt
+V3,Constraint violation (input_b = X),X,x,PASS,sim-log.txt
+V4,Reset priority (1 1 1 1),0,0,PASS,sim-log.txt
